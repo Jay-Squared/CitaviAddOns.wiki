@@ -1,0 +1,1 @@
+* [Kurztitel-Schema anpassen](https://github.com/Jay-Squared/CitaviAddOns/wiki/DE-Short-Title-Generator)
